@@ -7,6 +7,3 @@ en importación de Excel).
 
 Publicada con GitHub Pages directamente desde `main` — no tiene build, es un
 solo `index.html`.
-
-Antes de enviar la solicitud a Mercado Libre: reemplazar el placeholder de
-contacto en `index.html` por el mail real una vez esté creado.
