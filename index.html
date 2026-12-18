@@ -4,79 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Millasur App — Seguimiento logístico</title>
-<style>
-  :root {
-    --verde: #1f7a4d;
-    --verde-oscuro: #14532d;
-    --texto: #1e293b;
-    --texto-suave: #475569;
-    --fondo: #f8faf9;
-    --borde: #e2e8f0;
-  }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    color: var(--texto);
-    background: var(--fondo);
-    line-height: 1.6;
-  }
-  header {
-    background: var(--verde-oscuro);
-    color: white;
-    padding: 56px 24px 64px;
-    text-align: center;
-  }
-  header h1 {
-    margin: 0 0 8px;
-    font-size: 2.2rem;
-  }
-  header p {
-    margin: 0;
-    font-size: 1.1rem;
-    color: #d1fae5;
-  }
-  main {
-    max-width: 760px;
-    margin: -32px auto 0;
-    padding: 0 20px 60px;
-  }
-  .card {
-    background: white;
-    border: 1px solid var(--borde);
-    border-radius: 12px;
-    padding: 28px 32px;
-    margin-bottom: 20px;
-    box-shadow: 0 1px 3px rgba(0,0,0,0.04);
-  }
-  .card h2 {
-    margin-top: 0;
-    font-size: 1.15rem;
-    color: var(--verde-oscuro);
-  }
-  .card p {
-    color: var(--texto-suave);
-    margin-bottom: 0;
-  }
-  .estado {
-    display: inline-block;
-    background: #ecfdf5;
-    color: var(--verde-oscuro);
-    border: 1px solid #a7f3d0;
-    border-radius: 999px;
-    padding: 4px 14px;
-    font-size: 0.85rem;
-    font-weight: 600;
-    margin-bottom: 8px;
-  }
-  footer {
-    text-align: center;
-    color: var(--texto-suave);
-    font-size: 0.9rem;
-    padding: 20px;
-  }
-  a { color: var(--verde); }
-</style>
+<link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
@@ -126,6 +54,62 @@
       operan con Millasur como su operador logístico de última milla. No es una
       aplicación pública de uso general.
     </p>
+  </div>
+
+  <div class="card">
+    <h2>Cómo se ve</h2>
+    <p style="margin-bottom: 16px;">
+      Mockups de las pantallas en construcción — todavía no hay capturas reales porque
+      la app está en desarrollo.
+    </p>
+    <div class="mockups">
+
+      <figure class="mockup">
+        <div class="mockup-screen">
+          <div class="mockup-inner">
+            <div class="mockup-titlebar">Escaneo en depósito</div>
+            <div class="qr-viewfinder">
+              <span class="qr-corner-a"></span>
+              <span class="qr-corner-b"></span>
+            </div>
+            <div class="qr-resultado">
+              <strong>Paquete #A4F21</strong>
+              Cliente: Vendedor Ejemplo
+            </div>
+            <div class="qr-boton">Confirmar ingreso</div>
+          </div>
+        </div>
+        <figcaption>App del coordinador/chofer — lectura de QR</figcaption>
+      </figure>
+
+      <figure class="mockup">
+        <div class="mockup-screen">
+          <div class="mockup-inner">
+            <div class="mockup-titlebar">Seguimiento del paquete</div>
+            <div class="timeline">
+              <div class="timeline-item done"><span class="timeline-dot"></span> Creado</div>
+              <div class="timeline-item done"><span class="timeline-dot"></span> En depósito</div>
+              <div class="timeline-item activo"><span class="timeline-dot"></span> En reparto</div>
+              <div class="timeline-item"><span class="timeline-dot"></span> Entregado</div>
+            </div>
+          </div>
+        </div>
+        <figcaption>Estado de un envío, paso a paso</figcaption>
+      </figure>
+
+      <figure class="mockup">
+        <div class="mockup-screen">
+          <div class="mockup-inner">
+            <div class="mockup-titlebar">Portal del vendedor</div>
+            <div class="portal-fila">#A4F21 <span class="chip entregado">Entregado</span></div>
+            <div class="portal-fila">#B9C03 <span class="chip reparto">En reparto</span></div>
+            <div class="portal-fila">#C1D88 <span class="chip creado">Creado</span></div>
+          </div>
+        </div>
+        <figcaption>Vendedor con su cuenta ML vinculada</figcaption>
+      </figure>
+
+    </div>
   </div>
 
   <div class="card">

@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Millasur App — Autorización de Mercado Libre</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+  <h1>Millasur App</h1>
+  <p>Retorno de la autorización de Mercado Libre</p>
+</header>
+
+<main>
+
+  <div class="card" id="caja-codigo" style="display:none;">
+    <h2>Código de autorización</h2>
+    <p style="margin-bottom: 12px;">
+      Mercado Libre autorizó la cuenta y te redirigió acá con este código. Copialo y
+      pasámelo para completar la vinculación — este código es de un solo uso y expira
+      en pocos minutos.
+    </p>
+    <div class="codigo-box" id="valor-codigo"></div>
+    <button class="copiar-boton" id="boton-copiar" type="button">Copiar código</button>
+    <span class="copiar-estado" id="estado-copiar"></span>
+  </div>
+
+  <div class="card" id="caja-error" style="display:none;">
+    <h2>Mercado Libre devolvió un error</h2>
+    <p id="valor-error"></p>
+  </div>
+
+  <div class="card" id="caja-vacia" style="display:none;">
+    <h2>Nada que mostrar</h2>
+    <p>
+      Esta página es el punto de retorno de la autorización de Mercado Libre para
+      Millasur App (OAuth redirect URI) — no se visita directamente. Si llegaste acá
+      sin un código en la URL, no hay nada que hacer en esta pantalla.
+    </p>
+  </div>
+
+</main>
+
+<footer>
+  Millasur App · página de retorno técnica, no de uso general
+</footer>
+
+<script>
+  const parametros = new URLSearchParams(window.location.search);
+  const code = parametros.get("code");
+  const error = parametros.get("error");
+  const errorDescripcion = parametros.get("error_description");
+
+  if (code) {
+    document.getElementById("caja-codigo").style.display = "block";
+    document.getElementById("valor-codigo").textContent = code;
+
+    document.getElementById("boton-copiar").addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(code);
+        document.getElementById("estado-copiar").textContent = "Copiado ✓";
+      } catch (e) {
+        document.getElementById("estado-copiar").textContent = "No se pudo copiar, seleccioná el texto a mano.";
+      }
+    });
+  } else if (error) {
+    document.getElementById("caja-error").style.display = "block";
+    document.getElementById("valor-error").textContent =
+      errorDescripcion ? `${error}: ${errorDescripcion}` : error;
+  } else {
+    document.getElementById("caja-vacia").style.display = "block";
+  }
+</script>
+
+</body>
+</html>
