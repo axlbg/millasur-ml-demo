@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Millasur App — Seguimiento logístico</title>
+<style>
+  :root {
+    --verde: #1f7a4d;
+    --verde-oscuro: #14532d;
+    --texto: #1e293b;
+    --texto-suave: #475569;
+    --fondo: #f8faf9;
+    --borde: #e2e8f0;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: var(--texto);
+    background: var(--fondo);
+    line-height: 1.6;
+  }
+  header {
+    background: var(--verde-oscuro);
+    color: white;
+    padding: 56px 24px 64px;
+    text-align: center;
+  }
+  header h1 {
+    margin: 0 0 8px;
+    font-size: 2.2rem;
+  }
+  header p {
+    margin: 0;
+    font-size: 1.1rem;
+    color: #d1fae5;
+  }
+  main {
+    max-width: 760px;
+    margin: -32px auto 0;
+    padding: 0 20px 60px;
+  }
+  .card {
+    background: white;
+    border: 1px solid var(--borde);
+    border-radius: 12px;
+    padding: 28px 32px;
+    margin-bottom: 20px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+  }
+  .card h2 {
+    margin-top: 0;
+    font-size: 1.15rem;
+    color: var(--verde-oscuro);
+  }
+  .card p {
+    color: var(--texto-suave);
+    margin-bottom: 0;
+  }
+  .estado {
+    display: inline-block;
+    background: #ecfdf5;
+    color: var(--verde-oscuro);
+    border: 1px solid #a7f3d0;
+    border-radius: 999px;
+    padding: 4px 14px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+  }
+  footer {
+    text-align: center;
+    color: var(--texto-suave);
+    font-size: 0.9rem;
+    padding: 20px;
+  }
+  a { color: var(--verde); }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Millasur App</h1>
+  <p>Sistema propio de seguimiento logístico, en desarrollo</p>
+</header>
+
+<main>
+
+  <div class="card">
+    <h2>Qué es Millasur</h2>
+    <p>
+      Millasur es una empresa de logística de última milla en Argentina. Hoy gestiona
+      la asignación de paquetes a choferes, la entrega y la liquidación a través de un
+      sistema interno propio basado en la carga de planillas de los distintos
+      proveedores con los que trabaja.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>Qué es Millasur App</h2>
+    <p>
+      Millasur App es la nueva versión de ese sistema interno: reemplaza la carga manual
+      de planillas por lectura directa de códigos QR en depósito y por sincronización
+      automática con el estado de los envíos de los vendedores que usan Millasur como su
+      operador logístico, incluyendo a los que venden por Mercado Libre.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>Qué hace con una cuenta de Mercado Libre vinculada</h2>
+    <p>
+      Cuando un vendedor vincula su cuenta de Mercado Libre, Millasur App consulta el
+      estado de sus envíos para reflejarlo en el seguimiento logístico interno —
+      asignación a un chofer, paso por depósito, entrega — sin que el vendedor tenga que
+      cargar ni confirmar nada a mano. La aplicación no publica, modifica ni cancela
+      publicaciones ni ventas: solo lee el estado de los envíos que Millasur ya
+      transporta.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>Para quién es</h2>
+    <p>
+      Uso interno de Millasur, de su equipo de logística y de los vendedores que ya
+      operan con Millasur como su operador logístico de última milla. No es una
+      aplicación pública de uso general.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>Estado del proyecto</h2>
+    <span class="estado">En desarrollo activo</span>
+    <p>
+      Millasur App está en construcción. El objetivo inmediato es un piloto acotado con
+      el equipo interno, los choferes y un primer grupo de vendedores actuales de
+      Millasur (del orden de 50 usuarios en esta primera etapa).
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>Contacto</h2>
+    <p>
+      [PENDIENTE: completar con el mail de contacto antes de enviar la solicitud a Mercado Libre]
+    </p>
+  </div>
+
+</main>
+
+<footer>
+  Millasur App · página de presentación para la solicitud de acceso a la API de Mercado Libre
+</footer>
+
+</body>
+</html>
